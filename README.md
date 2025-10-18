@@ -129,6 +129,9 @@ In Power Query:
 ✅ Enabled City Hospital’s management to:
 - Identify high-performing specialties  
 - Optimize doctor allocations  
-- Improve cost efficiency through profit tracking  
+- Improve cost efficiency through profit tracking
+  
+## Performance and Revenue Dashboard
 
-
+<img width="1738" height="881" alt="Revenue for Hospital Transaction" src="https://github.com/user-attachments/assets/785bb898-40a2-498f-b92f-30d57d045df1" />
+<img width="1708" height="877" alt="Performance for hospital transaction" src="https://github.com/user-attachments/assets/75acecf9-fedd-4b70-9e72-6127de03608b" />
